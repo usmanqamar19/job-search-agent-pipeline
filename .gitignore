@@ -1,0 +1,26 @@
+# Personal data: never commit
+profile/
+applications/
+data/
+tracker.csv
+dashboard.html
+STATUS.md
+MORNING-BRIEF.md
+
+# Local agent settings
+.claude/settings.local.json
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Node
+node_modules/
+
+# Generated documents
+*.docx
+~$*
+
+# macOS
+.DS_Store
